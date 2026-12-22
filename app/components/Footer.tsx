@@ -66,10 +66,13 @@ const Footer: React.FC<FooterProps> = ({ t }) => {
         {/* Bottom Bar */}
         <div className="border-t border-slate-800 mt-12 pt-8 text-xs text-center flex flex-col md:flex-row justify-between items-center gap-4">
           <p>&copy; 2024-{new Date().getFullYear()} LYSS Technology Pvt Ltd. {t.footer.rights}</p>
-          <div className="flex gap-6">
+          <div className="flex flex-wrap justify-center gap-6">
             <Link href="/checkout-page" className="hover:text-white transition-colors">Checkout</Link>
             <Link href="/privacy-page" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="/terms-page" className="hover:text-white transition-colors">Terms of Service</Link>
+            <Link href="/data-deletion" className="hover:text-white transition-colors">
+              Data Protection &amp; Deletion
+            </Link>
             <Link href="/refund-page" className="hover:text-white transition-colors text-purple-400 font-medium">Cancellation & Refund Policy</Link>
           </div>
         </div>
